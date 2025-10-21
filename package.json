@@ -1,0 +1,20 @@
+{
+  "name": "minecraft-bot",
+  "version": "1.0.0",
+  "description": "بوت ماينكرافت بسيط باستخدام Node.js و mineflayer",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "keywords": [
+    "minecraft",
+    "bot",
+    "mineflayer",
+    "nodejs"
+  ],
+  "author": "اسمك هنا",
+  "license": "MIT",
+  "dependencies": {
+    "mineflayer": "^4.21.0"
+  }
+}

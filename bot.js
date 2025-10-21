@@ -4,7 +4,7 @@ const mineflayer = require('mineflayer');
 const bot = mineflayer.createBot({
   host: 'tttyyyrr123.aternos.me', // عنوان السيرفر (غيّره إلى IP السيرفر)
   port: 41211,       // المنفذ الافتراضي
-  username: 'Bot_ChatGPT', // اسم المستخدم للبوت
+  username: 'B211tt', // اسم المستخدم للبوت
   version: false // يكتشف الإصدار تلقائيًا
 });
 
